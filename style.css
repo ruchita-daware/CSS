@@ -1,0 +1,32 @@
+/* h1{
+    color: red;
+}
+p{
+    color: blue;
+}
+button{
+    background-color: rgb(41, 13, 225);
+    color: white;
+}
+body{
+    background-color: #ffff00;
+} */
+*{
+    color: purple;
+}
+h1{
+    color: red;
+}
+#heading2{
+    color: yellow;
+}
+.para{
+    color: blue;
+}
+#box{
+    background-color: rgb(122, 155, 183);
+    color:white;
+}
+.heading{
+    color: red;
+}
